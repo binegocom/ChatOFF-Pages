@@ -1,0 +1,3 @@
+# ChatOFF (com.binego.chatoff) app-ads.txt
+# Docs: https://support.google.com/admob/answer/9363762
+google.com, pub-7480152900617877, DIRECT, f08c47fec0942fa0
